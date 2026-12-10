@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Dagan Web Services
 
-# Run and deploy your AI Studio app
+Source for [daganwebservices.com](https://daganwebservices.com), the site for my web design and development business in Denton, TX.
 
-This contains everything you need to run your app locally.
+## Stack
 
-View your app in AI Studio: https://ai.studio/apps/70f8f7b6-4dc8-4c10-891e-4c67c351bdaf
+- Plain HTML, CSS and JavaScript. No framework, no page builder.
+- [Vite](https://vite.dev) for the dev server and the production build.
+- Hosted on Vercel.
 
-## Run Locally
+## Run it locally
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build in dist/
+```
 
+## Layout
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- `index.html`, `work.html`, `blog.html`, `blog/*.html`: the pages
+- `src/site.css`, `src/site.js`: one shared stylesheet and one script for every page
+- `src/fonts/`: self-hosted fonts (SIL Open Font License, see `src/fonts/LICENSE.txt`)
+- `public/`: images, icons, `robots.txt`, `sitemap.xml`
+- `api/ping.js` and `vercel.json`: a daily read-only request that keeps a client project's database from being paused for inactivity, plus caching rules

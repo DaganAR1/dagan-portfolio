@@ -16,7 +16,6 @@ export default defineConfig({
       input: {
         main:        resolve(__dirname, 'index.html'),
         work:        resolve(__dirname, 'work.html'),
-        examples:    resolve(__dirname, 'examples.html'),
         blog:        resolve(__dirname, 'blog.html'),
         blogCost:    resolve(__dirname, 'blog/how-much-does-a-website-cost-denton-tx.html'),
         blogSigns:   resolve(__dirname, 'blog/5-signs-your-website-is-hurting-your-business.html'),
