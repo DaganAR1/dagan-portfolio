@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0 --clearScreen=false",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "cities": "node scripts/build-city-pages.mjs"
   },
   "dependencies": {
     "vite": "^6.2.3"

@@ -28,7 +28,7 @@
     <meta name="twitter:description" content="Custom web design & development for small businesses in Denton, TX. Fast websites that rank on Google." />
     <meta name="twitter:image"       content="https://daganwebservices.com/og.jpg" />
 
-    <!-- JSON-LD: Person + LocalBusiness + WebSite -->
+    <!-- JSON-LD: WebSite + Person + LocalBusiness + FAQPage -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -36,7 +36,12 @@
         {
           "@type": "WebSite",
           "name": "Dagan Web Services",
-          "url": "https://daganwebservices.com"
+          "url": "https://daganwebservices.com",
+          "@id": "https://daganwebservices.com/#website",
+          "publisher": {
+            "@id": "https://daganwebservices.com/#business"
+          },
+          "inLanguage": "en-US"
         },
         {
           "@type": "Person",
@@ -48,27 +53,176 @@
             "addressLocality": "Denton",
             "addressRegion": "TX",
             "addressCountry": "US"
-          }
+          },
+          "@id": "https://daganwebservices.com/#dagan",
+          "worksFor": {
+            "@id": "https://daganwebservices.com/#business"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of North Texas",
+            "sameAs": "https://en.wikipedia.org/wiki/University_of_North_Texas"
+          },
+          "knowsAbout": [
+            "Web design",
+            "Web development",
+            "Local SEO",
+            "E-commerce development"
+          ]
         },
         {
-          "@type": ["LocalBusiness", "ProfessionalService"],
+          "@type": [
+            "LocalBusiness",
+            "ProfessionalService"
+          ],
+          "@id": "https://daganwebservices.com/#business",
           "name": "Dagan Web Services",
           "url": "https://daganwebservices.com",
           "description": "Custom web design, web development, and local SEO services for small businesses in Denton, TX and the DFW Metroplex. Hand-coded websites built for performance, search rankings, and conversions.",
+          "email": "daganwebservices@gmail.com",
+          "founder": {
+            "@id": "https://daganwebservices.com/#dagan"
+          },
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Denton",
             "addressRegion": "TX",
             "addressCountry": "US"
           },
-          "areaServed": ["Denton, TX", "DFW Metroplex", "North Texas"],
-          "serviceType": ["Web Design", "Web Development", "Website Redesign", "E-Commerce Development", "Local SEO", "Landing Page Design"],
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Denton",
+              "sameAs": "https://en.wikipedia.org/wiki/Denton,_Texas",
+              "url": "https://daganwebservices.com/web-design-denton-tx.html"
+            },
+            {
+              "@type": "City",
+              "name": "Corinth",
+              "sameAs": "https://en.wikipedia.org/wiki/Corinth,_Texas",
+              "url": "https://daganwebservices.com/web-design-corinth-tx.html"
+            },
+            {
+              "@type": "City",
+              "name": "Lewisville",
+              "sameAs": "https://en.wikipedia.org/wiki/Lewisville,_Texas",
+              "url": "https://daganwebservices.com/web-design-lewisville-tx.html"
+            },
+            {
+              "@type": "City",
+              "name": "Flower Mound",
+              "sameAs": "https://en.wikipedia.org/wiki/Flower_Mound,_Texas",
+              "url": "https://daganwebservices.com/web-design-flower-mound-tx.html"
+            },
+            {
+              "@type": "City",
+              "name": "Frisco",
+              "sameAs": "https://en.wikipedia.org/wiki/Frisco,_Texas",
+              "url": "https://daganwebservices.com/web-design-frisco-tx.html"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Dallas–Fort Worth Metroplex"
+            }
+          ],
+          "serviceType": [
+            "Web Design",
+            "Web Development",
+            "Website Redesign",
+            "E-Commerce Development",
+            "Local SEO",
+            "Landing Page Design"
+          ],
           "priceRange": "$500–$3,000",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Website plans",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Starter",
+                "description": "Single-page custom website with contact form, basic SEO and hosting setup.",
+                "price": "500",
+                "priceCurrency": "USD",
+                "url": "https://daganwebservices.com/#pricing"
+              },
+              {
+                "@type": "Offer",
+                "name": "Growth",
+                "description": "Up to 5 custom pages with local SEO, appointment booking and Google Maps and reviews integration.",
+                "price": "1500",
+                "priceCurrency": "USD",
+                "url": "https://daganwebservices.com/#pricing"
+              },
+              {
+                "@type": "Offer",
+                "name": "The Works",
+                "description": "E-commerce or booking platform with a custom back end and member login areas.",
+                "price": "3000",
+                "priceCurrency": "USD",
+                "url": "https://daganwebservices.com/#pricing"
+              }
+            ]
+          },
           "image": "https://daganwebservices.com/og.jpg",
           "logo": "https://daganwebservices.com/favicon.png",
           "sameAs": [
             "https://www.instagram.com/daganwebservices/",
             "https://www.facebook.com/profile.php?id=61589825487960"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://daganwebservices.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Why not just use Wix or Squarespace?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "They're fine for getting something up quickly. The trade-offs show up later: template sites tend to load slower, they give you less control over how you appear on Google, and they look like other businesses in your industry. A custom site has only what your customers need on it, and you own it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does a project take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A landing page usually takes 5 to 10 days, and a full business site 2 to 4 weeks. I won't skip testing to hit a date. The other variable is how quickly you can review designs and send content."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I update the site myself after launch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, if you want to. I can build the site on a content system such as Sanity or Contentful, which lets you change text and photos without touching code. If you'd rather not, send me the changes and I'll make them."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What do you need from me to get started?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Your time for the first call, and feedback when I send the design. I'll ask for your logo, brand colors and any text or photos as I need them. After that, most of the work is on my side."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you handle hosting and ongoing maintenance?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. I set up your hosting and you own the site fully. Each plan has a monthly fee ($50, or $100 on The Works) that keeps it hosted, updated, and supported. If you want more, like regular content updates or monthly SEO reporting, I offer retainers starting at $150/month."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "You're a student. Is that a problem?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. I study Computer Engineering at UNT, and what I learn there goes straight into client projects. It does mean my rates are lower, because I'm early in my career. The three client sites on this page are the best way to judge the work."
+              }
+            }
           ]
         }
       ]
@@ -858,6 +1012,14 @@
                     </ul>
                 </div>
             </div>
+            <nav class="foot-areas" aria-label="Service areas">
+                <span>Web design in</span>
+                <a href="/web-design-denton-tx.html">Denton</a>
+                <a href="/web-design-corinth-tx.html">Corinth</a>
+                <a href="/web-design-lewisville-tx.html">Lewisville</a>
+                <a href="/web-design-flower-mound-tx.html">Flower Mound</a>
+                <a href="/web-design-frisco-tx.html">Frisco</a>
+            </nav>
             <p class="foot-word" aria-hidden="true" data-chars>Dagan Web Services</p>
             <div class="foot-base">
                 <span>© <span data-year>2026</span> Dagan Web Services · Denton, TX</span>

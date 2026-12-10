@@ -970,6 +970,12 @@ input, select, textarea { font: inherit; color: inherit; }
 @media (hover: hover) { .foot-col a:hover { color: var(--marker); } }
 /* the wordmark is sized so it runs the full width of the page, edge to edge */
 .foot > .wrap { container-type: inline-size; }
+.foot-areas { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 22px; margin-top: clamp(28px, 4vw, 44px); padding-top: 20px; border-top: 1px solid var(--line-night); font-size: .98rem; }
+.foot-areas span { font: 500 .7rem/1 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--on-night-2); }
+.foot-areas a { color: var(--on-night); transition: color .2s; padding-block: 6px; }
+@media (hover: hover) { .foot-areas a:hover { color: var(--marker); } }
+.city-facts { margin-bottom: 6px; }
+.page-head .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
 .foot-word {
   font: 800 clamp(2.9rem, calc((100vw - 2 * var(--gutter)) / 5.98), 13.8rem)/.8 var(--font-display); font-stretch: 75%; letter-spacing: -.045em; white-space: nowrap;
   margin: clamp(44px, 7vw, 96px) 0 0 -.04em; color: var(--on-night); user-select: none;
